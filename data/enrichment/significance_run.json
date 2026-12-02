@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-01T02:24:57Z",
+  "generatedAt": "2026-12-02T02:23:29Z",
   "model": "gemini-2.5-flash",
   "count_requested": 50,
-  "enriched": 0,
-  "failed": 1,
+  "enriched": 1,
+  "failed": 0,
   "dry_run": false,
   "results": [
     {
       "slug": "durham",
-      "status": "error",
-      "reason": "Gemini API exhausted retries"
+      "status": "ok",
+      "score": 6,
+      "category": "regional"
     }
   ],
   "summary": {
-    "entities_scored": 0,
-    "failed": 1
+    "entities_scored": 1,
+    "failed": 0
   }
 }
