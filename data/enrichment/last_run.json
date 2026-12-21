@@ -1,130 +1,369 @@
 {
-  "timestamp": "2026-12-21T09:31:33Z",
+  "timestamp": "2026-12-21T10:50:37Z",
   "model": "gemini",
-  "count_requested": 20,
-  "enriched": 20,
-  "failed": 0,
+  "count_requested": 60,
+  "enriched": 59,
+  "failed": 1,
   "dry_run": false,
   "entities": [
     {
-      "slug": "jean-barth\u00e9lemot-sorbier",
-      "status": "enriched",
-      "old_len": 78,
-      "new_len": 1817
-    },
-    {
-      "slug": "fran\u00e7ois-fournier-sarlov\u00e8ze",
-      "status": "enriched",
-      "old_len": 78,
-      "new_len": 1564
-    },
-    {
-      "slug": "jos-de-crdoba-y-rojas",
-      "status": "enriched",
-      "old_len": 158,
-      "new_len": 1907
-    },
-    {
-      "slug": "alexis-chalbos",
-      "status": "enriched",
-      "old_len": 78,
-      "new_len": 1928
-    },
-    {
-      "slug": "caesar-of-heisterbach",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1563
-    },
-    {
-      "slug": "yel\u00fc-chucai",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1809
-    },
-    {
-      "slug": "yel-chucai",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1665
-    },
-    {
-      "slug": "lambert-of-saragossa",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1482
-    },
-    {
-      "slug": "hovhannes-imastaser",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1432
-    },
-    {
-      "slug": "juan-rodr\u00edguez-cabrillo",
-      "status": "enriched",
-      "old_len": 318,
-      "new_len": 1983
-    },
-    {
-      "slug": "juan-rodrguez-cabrillo",
-      "status": "enriched",
-      "old_len": 318,
-      "new_len": 1722
-    },
-    {
-      "slug": "spinello-aretino",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1614
-    },
-    {
-      "slug": "eleanor-fair-maid-of-brittany",
-      "status": "enriched",
-      "old_len": 679,
-      "new_len": 1510
-    },
-    {
-      "slug": "\u1e25arb\u012b-ibr\u0101h\u012bm-ibn-is\u1e25\u0101q",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1784
-    },
-    {
-      "slug": "arb-ibrhm-ibn-isq",
-      "status": "enriched",
-      "old_len": 238,
-      "new_len": 1861
-    },
-    {
-      "slug": "hendrik-van-cuyk",
+      "slug": "cesare-maria-de-vecchi",
       "status": "enriched",
       "old_len": 118,
+      "new_len": 1357
+    },
+    {
+      "slug": "philip-of-artois-count-of-eu",
+      "status": "failed",
+      "reason": "Expecting property name enclosed in double quotes: line 57 column 7 (char 4596)"
+    },
+    {
+      "slug": "quintus-caecilius-metellus-macedonicus",
+      "status": "enriched",
+      "old_len": 329,
+      "new_len": 1850
+    },
+    {
+      "slug": "johannes-von-goch",
+      "status": "enriched",
+      "old_len": 169,
+      "new_len": 1814
+    },
+    {
+      "slug": "rutilius-claudius-namatianus",
+      "status": "enriched",
+      "old_len": 329,
+      "new_len": 1671
+    },
+    {
+      "slug": "japanese",
+      "status": "enriched",
+      "old_len": 249,
+      "new_len": 1908
+    },
+    {
+      "slug": "gaius-asinius-pollio",
+      "status": "enriched",
+      "old_len": 329,
+      "new_len": 1589
+    },
+    {
+      "slug": "nashit",
+      "status": "enriched",
+      "old_len": 169,
+      "new_len": 1838
+    },
+    {
+      "slug": "timarete",
+      "status": "enriched",
+      "old_len": 329,
+      "new_len": 1912
+    },
+    {
+      "slug": "timotheos",
+      "status": "enriched",
+      "old_len": 329,
+      "new_len": 1733
+    },
+    {
+      "slug": "adnaan-abidi",
+      "status": "enriched",
+      "old_len": 169,
+      "new_len": 1608
+    },
+    {
+      "slug": "sara-gill",
+      "status": "enriched",
+      "old_len": 169,
+      "new_len": 1864
+    },
+    {
+      "slug": "christian-gottfried-krause",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1848
+    },
+    {
+      "slug": "arn",
+      "status": "enriched",
+      "old_len": 319,
+      "new_len": 1300
+    },
+    {
+      "slug": "claude-de-la-baume",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1857
+    },
+    {
+      "slug": "gaspar-de-z\u00fa\u00f1iga-y-avellaneda",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1489
+    },
+    {
+      "slug": "ambrose-marchal",
+      "status": "enriched",
+      "old_len": 159,
+      "new_len": 1423
+    },
+    {
+      "slug": "berhtwald",
+      "status": "enriched",
+      "old_len": 319,
+      "new_len": 1426
+    },
+    {
+      "slug": "annibale-bozzuti",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1709
+    },
+    {
+      "slug": "shio-of-mgvime",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1434
+    },
+    {
+      "slug": "kushyar-gilani",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1698
+    },
+    {
+      "slug": "antoine-bibesco",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1552
+    },
+    {
+      "slug": "joseph-edward-willard",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1986
+    },
+    {
+      "slug": "josip-kopini\u010d",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1966
+    },
+    {
+      "slug": "christopher-j-turner",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1845
+    },
+    {
+      "slug": "juan-de-borja-y-castro",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1940
+    },
+    {
+      "slug": "jean-herly",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1772
+    },
+    {
+      "slug": "george-halsey-perley",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1915
+    },
+    {
+      "slug": "russell-marshall",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1719
+    },
+    {
+      "slug": "ivan-baryatinsky",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1806
+    },
+    {
+      "slug": "gonzalo-facio-segreda",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1803
+    },
+    {
+      "slug": "emile-francqui",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1915
+    },
+    {
+      "slug": "karl-johann-baptist-prince-of-dietrichstein",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1657
+    },
+    {
+      "slug": "norberto-quirno-costa",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1412
+    },
+    {
+      "slug": "charles-de-morny-duke-of-morny",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1514
+    },
+    {
+      "slug": "willem-buys",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1433
+    },
+    {
+      "slug": "camille-silvy",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1801
+    },
+    {
+      "slug": "john-henderson",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1552
+    },
+    {
+      "slug": "francisco-astaburuaga-cienfuegos",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1702
+    },
+    {
+      "slug": "azov",
+      "status": "enriched",
+      "old_len": 319,
+      "new_len": 1693
+    },
+    {
+      "slug": "barlaam-of-seminara",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1742
+    },
+    {
+      "slug": "herman-of-carinthia",
+      "status": "enriched",
+      "old_len": 239,
       "new_len": 1822
     },
     {
-      "slug": "apkar-tebir",
+      "slug": "agostino-steuco",
       "status": "enriched",
-      "old_len": 118,
+      "old_len": 239,
+      "new_len": 1539
+    },
+    {
+      "slug": "ingelger",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1938
+    },
+    {
+      "slug": "thomas-of-lancaster-1st-duke-of-clarence",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1769
+    },
+    {
+      "slug": "dominic-constantine-prince-of-lwenstein-wertheim-rochefort",
+      "status": "enriched",
+      "old_len": 159,
+      "new_len": 1412
+    },
+    {
+      "slug": "alexandre-th\u00e9odore-victor-comte-de-lameth",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1478
+    },
+    {
+      "slug": "carl-gustaf-roos",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1660
+    },
+    {
+      "slug": "juan-jos\u00e9-viamonte",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1846
+    },
+    {
+      "slug": "li-guangli",
+      "status": "enriched",
+      "old_len": 319,
+      "new_len": 1796
+    },
+    {
+      "slug": "duke-george-augustus-of-mecklenburg",
+      "status": "enriched",
+      "old_len": 79,
       "new_len": 1963
     },
     {
-      "slug": "francesco-di-paola-villadecani",
+      "slug": "mu\u1e25ammad-ibn-na\u1e63r-al-marwaz\u012b",
       "status": "enriched",
-      "old_len": 118,
-      "new_len": 1800
+      "old_len": 239,
+      "new_len": 1699
     },
     {
-      "slug": "antonio-del-rinc\u00f3n",
+      "slug": "muammad-ibn-nar-al-marwaz",
       "status": "enriched",
-      "old_len": 118,
-      "new_len": 1644
+      "old_len": 239,
+      "new_len": 1836
     },
     {
-      "slug": "antonio-del-rincn",
+      "slug": "shah-shuja",
       "status": "enriched",
-      "old_len": 118,
-      "new_len": 1702
+      "old_len": 239,
+      "new_len": 1401
+    },
+    {
+      "slug": "orotnets\u02bbi-hovhann\u0113s-vardapet",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1923
+    },
+    {
+      "slug": "orotnetsi-hovhanns-vardapet",
+      "status": "enriched",
+      "old_len": 239,
+      "new_len": 1501
+    },
+    {
+      "slug": "christopher-rave",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1806
+    },
+    {
+      "slug": "oscar-comettant",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1716
+    },
+    {
+      "slug": "jen\u0151-zichy",
+      "status": "enriched",
+      "old_len": 79,
+      "new_len": 1397
+    },
+    {
+      "slug": "said-i-ibn-idris",
+      "status": "enriched",
+      "old_len": 319,
+      "new_len": 1755
     }
   ]
 }
