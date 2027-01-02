@@ -1,110 +1,370 @@
 {
-  "timestamp": "2027-01-02T05:10:00Z",
-  "model": "github",
-  "count_requested": 20,
-  "enriched": 0,
-  "failed": 20,
+  "timestamp": "2027-01-02T08:21:45Z",
+  "model": "gemini",
+  "count_requested": 60,
+  "enriched": 60,
+  "failed": 0,
   "dry_run": false,
   "entities": [
     {
+      "slug": "michel-pignolet-de-montclair",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1709
+    },
+    {
+      "slug": "achille-pierre-dionis-du-sjour",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1426
+    },
+    {
+      "slug": "ours-pierre-armand-petit-dufrnoy",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1421
+    },
+    {
+      "slug": "giovanni-doria",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1659
+    },
+    {
+      "slug": "vicente-liem-de-la-paz",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1723
+    },
+    {
+      "slug": "anbal-muoz-duque",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1941
+    },
+    {
+      "slug": "estephan-el-douaihy",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1937
+    },
+    {
+      "slug": "albert-marie-de-monlon",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1525
+    },
+    {
+      "slug": "victor-hugo-martnez-contreras",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1985
+    },
+    {
+      "slug": "slobodan-tambuk",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1883
+    },
+    {
+      "slug": "aurelio-gonzlez",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1791
+    },
+    {
+      "slug": "george-frederick-of-waldeck-eisenberg",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1919
+    },
+    {
+      "slug": "gildardo-magaa",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1717
+    },
+    {
+      "slug": "li-jinzhong",
+      "status": "enriched",
+      "old_len": 234,
+      "new_len": 1914
+    },
+    {
+      "slug": "li-guangbi",
+      "status": "enriched",
+      "old_len": 234,
+      "new_len": 1911
+    },
+    {
+      "slug": "valerian-zubov",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1917
+    },
+    {
+      "slug": "jean-franois-bastide",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1829
+    },
+    {
+      "slug": "achille-compagnoni",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1477
+    },
+    {
+      "slug": "frdric-dubois-damiens",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1660
+    },
+    {
+      "slug": "philippe-franois-joseph-le-bas",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1753
+    },
+    {
+      "slug": "antonio-gonzlez-velzquez",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1880
+    },
+    {
+      "slug": "alcobendas",
+      "status": "enriched",
+      "old_len": 73,
+      "new_len": 1996
+    },
+    {
+      "slug": "schlitz",
+      "status": "enriched",
+      "old_len": 73,
+      "new_len": 1657
+    },
+    {
+      "slug": "liptovsk-hrdok",
+      "status": "enriched",
+      "old_len": 73,
+      "new_len": 1476
+    },
+    {
+      "slug": "vertou",
+      "status": "enriched",
+      "old_len": 73,
+      "new_len": 1970
+    },
+    {
+      "slug": "pan-islamism",
+      "status": "enriched",
+      "old_len": 153,
+      "new_len": 1780
+    },
+    {
+      "slug": "aenne-biermann",
+      "status": "enriched",
+      "old_len": 233,
+      "new_len": 1937
+    },
+    {
+      "slug": "jonah-gogol",
+      "status": "enriched",
+      "old_len": 73,
+      "new_len": 1983
+    },
+    {
+      "slug": "henry-carrington-lancaster",
+      "status": "enriched",
+      "old_len": 153,
+      "new_len": 1417
+    },
+    {
+      "slug": "ralph-of-domfront",
+      "status": "enriched",
+      "old_len": 263,
+      "new_len": 1963
+    },
+    {
+      "slug": "carloman-i",
+      "status": "enriched",
+      "old_len": 263,
+      "new_len": 1829
+    },
+    {
+      "slug": "hamburg-culture",
+      "status": "enriched",
+      "old_len": 152,
+      "new_len": 1620
+    },
+    {
+      "slug": "aimable-plissier",
+      "status": "enriched",
+      "old_len": 276,
+      "new_len": 1486
+    },
+    {
+      "slug": "g\u00fcnther-xli-count-of-schwarzburg-arnstadt",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1857
+    },
+    {
+      "slug": "claes-r\u00e5lamb",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1639
+    },
+    {
+      "slug": "jacques-fran\u00e7ois-de-chambray",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1593
+    },
+    {
+      "slug": "dwi-rubiyanti-kholifah",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1618
+    },
+    {
+      "slug": "sakanoue-no-korenori",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1945
+    },
+    {
+      "slug": "ludovico-di-varthema",
+      "status": "enriched",
+      "old_len": 356,
+      "new_len": 1558
+    },
+    {
+      "slug": "khvalynsk-culture",
+      "status": "enriched",
+      "old_len": 152,
+      "new_len": 1863
+    },
+    {
+      "slug": "gajabahu-i-of-anuradhapura",
+      "status": "enriched",
+      "old_len": 436,
+      "new_len": 1753
+    },
+    {
+      "slug": "eric-v-of-denmark",
+      "status": "enriched",
+      "old_len": 658,
+      "new_len": 1493
+    },
+    {
+      "slug": "isaac-ben-joseph-ibn-pulgar",
+      "status": "enriched",
+      "old_len": 196,
+      "new_len": 1930
+    },
+    {
       "slug": "liberation-theology",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1876
     },
     {
-      "slug": "orientalism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "vladimir-magomedovich-semyonov",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1886
     },
     {
-      "slug": "sadducees",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "george-adamidi-bey-frash\u00ebri",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1570
     },
     {
-      "slug": "womens-suffrage",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "george-adamidi-bey-frashri",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1756
     },
     {
-      "slug": "private-property",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "miha-krek",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1799
     },
     {
-      "slug": "esotericism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "jozef-michal-poniatowski",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1743
     },
     {
-      "slug": "kristallnacht",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "georg-jacob-vollweiler",
+      "status": "enriched",
+      "old_len": 155,
+      "new_len": 1872
     },
     {
-      "slug": "logical-positivism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "rueil-malmaison",
+      "status": "enriched",
+      "old_len": 235,
+      "new_len": 1747
     },
     {
-      "slug": "deism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "hlohovec",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1369
     },
     {
-      "slug": "monophysitism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "valparaso-de-gois",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1743
     },
     {
-      "slug": "nestorianism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "cabo-frio",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1985
     },
     {
-      "slug": "neo-nazism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "raymond-unwin",
+      "status": "enriched",
+      "old_len": 154,
+      "new_len": 1448
     },
     {
-      "slug": "lost-generation",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "ustadh-sis",
+      "status": "enriched",
+      "old_len": 235,
+      "new_len": 1937
     },
     {
-      "slug": "reaction",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "vrtsjrv",
+      "status": "enriched",
+      "old_len": 74,
+      "new_len": 1958
     },
     {
-      "slug": "new-age",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "ibr\u0101h\u012bm-ibn-sa\u02bf\u012bd-al-sahl\u012b",
+      "status": "enriched",
+      "old_len": 235,
+      "new_len": 1877
     },
     {
-      "slug": "population-genetics",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "ibrhm-ibn-sad-al-sahl",
+      "status": "enriched",
+      "old_len": 235,
+      "new_len": 1436
     },
     {
-      "slug": "waste-management",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "slug": "pan-slavism",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "slug": "unification-of-italy",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "slug": "fridays-for-future",
-      "status": "failed",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "slug": "kingdom-of-gwynedd",
+      "status": "enriched",
+      "old_len": 637,
+      "new_len": 1364
     }
   ]
 }
